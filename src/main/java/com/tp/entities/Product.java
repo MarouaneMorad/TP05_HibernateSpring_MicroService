@@ -1,9 +1,10 @@
 package com.tp.entities;
 
-import javax.persistence.Entity;
-import javax.persistence.GeneratedValue;
-import javax.persistence.GenerationType;
-import javax.persistence.Id;
+
+import jakarta.persistence.Entity;
+import jakarta.persistence.GeneratedValue;
+import jakarta.persistence.GenerationType;
+import jakarta.persistence.Id;
 
 @Entity
 public class Product {
@@ -15,7 +16,7 @@ public class Product {
 
     public Product() {}
 
-
+    // Getters et Setters
     public int getId() {
         return id;
     }
