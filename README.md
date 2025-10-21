@@ -1,4 +1,4 @@
-# TP05_HibernateSpring_MicroService
+# TP05 HibernateSpring :
 
 Vérification de la configuration:
 
